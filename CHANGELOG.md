@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05
+
+- Added Reuters coverage of the Silent Lynx research to the featured In the News card.
+
 ## 2026-11-25
 
 - Added the UZH DSI "The Next Wave" panel (Jun 10, 2027) to Upcoming Events, with the official UZH logo.

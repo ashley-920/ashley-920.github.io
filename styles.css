@@ -912,6 +912,10 @@ img, svg { display: block; max-width: 100%; }
 .press-card:hover { z-index:1; background:#101c1e; transform:translateY(-3px); }
 .press-thumb { position:relative; height:168px; overflow:hidden; background:#10191b; }
 .press-thumb::after { content:""; position:absolute; inset:0; background:linear-gradient(to top,rgba(9,7,13,.28),transparent 65%); pointer-events:none; }
+.press-thumb-reuters { display:flex; flex-direction:column; justify-content:space-between; padding:1.2rem; color:var(--paper); background:radial-gradient(ellipse at 80% 20%,rgba(114,242,219,.18),transparent 48%),linear-gradient(135deg,#132022,#090d0f 72%); font-family:var(--mono); }
+.press-thumb-reuters span { color:var(--cyan); font-size:.62rem; letter-spacing:.2em; }
+.press-thumb-reuters strong { font:650 clamp(1.5rem,3.3vw,3rem)/.9 var(--display); letter-spacing:-.04em; }
+.press-thumb-reuters small { color:#91a7a3; font-size:.5rem; letter-spacing:.12em; }
 .press-thumb img { width:100%; height:100%; object-fit:cover; filter:saturate(.82) contrast(1.04); transition:transform .45s,filter .45s; }
 .press-card:hover .press-thumb img { transform:scale(1.025); filter:saturate(1) contrast(1.02); }
 .press-card-featured .press-thumb, .press-card-wide .press-thumb { height:100%; min-height:310px; }

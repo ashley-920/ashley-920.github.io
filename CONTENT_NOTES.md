@@ -1,5 +1,9 @@
 # Content notes
 
+## 2026-12-05 content handover
+
+- Added Reuters's Oct 14, 2026 coverage of the Silent Lynx research by Chi-en Shen and Julian-Ferdinand Vögele, reported by Raphael Satter.
+
 ## 2026-11-25 content handover
 
 - The UZH event logo (`assets/logos/uzh-white.svg`) is the unmodified white UZH logo served by the event host, cybersecurity.dsi.uzh.ch.
