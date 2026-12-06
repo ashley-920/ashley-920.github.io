@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-06
+
+- Updated the featured Reuters news card with the article’s photo of the Orsk oil refinery.
+
 ## 2026-12-05
 
 - Added Reuters coverage of the Silent Lynx research to the featured In the News card.

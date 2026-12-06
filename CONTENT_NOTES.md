@@ -1,5 +1,9 @@
 # Content notes
 
+## 2026-12-06 content handover
+
+- The Reuters news card uses the lead photo of the Orsk oil refinery from the story’s syndicated copy, credited to Reuters/Stringer and taken on Aug 28, 2025. The local WebP retains the Reuters watermark. [CNA’s syndicated copy](https://www.channelnewsasia.com/business/kazakhstan-linked-hackers-targeted-russian-refinery-spied-city-government-researchers-say-6459426).
+
 ## 2026-12-05 content handover
 
 - Added Reuters's Oct 14, 2026 coverage of the Silent Lynx research by Chi-en Shen and Julian-Ferdinand Vögele, reported by Raphael Satter.
