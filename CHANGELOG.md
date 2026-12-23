@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-23
+
+- Added the 2026 SANS Difference Makers Award (Practitioner of the Year — DFIR & Threat Intelligence Forensicator) as a second card in the Honors band.
+- Added a breaking-news popup that plays footage from the 2026 award ceremony. It auto-opens once per visitor, can be reopened from a "Breaking" pill, and is also opened by the Honors card.
+
 ## 2026-12-06
 
 - Updated the featured Reuters news card with the article’s photo of the Orsk oil refinery.

@@ -1,5 +1,11 @@
 # Content notes
 
+## 2026-12-23 content handover
+
+- The Honors band's second card and the breaking-news popup cover the 2026 SANS Difference Makers Award: Practitioner of the Year in the DFIR & Threat Intelligence Forensicator category, announced at the December 15, 2026 ceremony in Washington, D.C. Category wording follows the awards page (https://www.sans.org/go/difference-makers-awards-2026).
+- The popup video is footage from the ceremony (kept as recorded — horizontal 720p, ~101 s, H.264, ~9 MB; losslessly remuxed for fast-start streaming). It uses `preload="none"`, so the file only downloads when a visitor presses play. The video poster is the opening wide stage frame; the Honors trophy still is a close-up from the acceptance remarks shown during the ceremony.
+- The popup auto-opens once per visitor (remembered in `localStorage`) and is reopenable from the fixed "Breaking" pill; the Honors card opens it too, and falls back to the awards page when scripting is unavailable.
+
 ## 2026-12-06 content handover
 
 - The Reuters news card uses the lead photo of the Orsk oil refinery from the story’s syndicated copy, credited to Reuters/Stringer and taken on Aug 28, 2025. The local WebP retains the Reuters watermark. [CNA’s syndicated copy](https://www.channelnewsasia.com/business/kazakhstan-linked-hackers-targeted-russian-refinery-spied-city-government-researchers-say-6459426).

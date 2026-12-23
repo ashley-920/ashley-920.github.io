@@ -514,3 +514,44 @@ if (window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers
     portrait.style.transform = 'rotateY(0deg) rotateX(0deg) rotateZ(.4deg)';
   });
 }
+
+// Breaking-news popup — SANS Difference Makers Award 2026 acceptance video
+const breakingDialog = document.querySelector('[data-breaking-dialog]');
+if (breakingDialog) {
+  const breakingStorageKey = 'breaking-dma-2026-dismissed';
+  const breakingVideo = breakingDialog.querySelector('video');
+  const openBreaking = () => {
+    if (!breakingDialog.open) breakingDialog.showModal();
+  };
+
+  [...document.querySelectorAll('[data-breaking-open]')].forEach((opener) =>
+    opener.addEventListener('click', (event) => {
+      event.preventDefault();
+      openBreaking();
+    }),
+  );
+  breakingDialog
+    .querySelector('[data-breaking-close]')
+    ?.addEventListener('click', () => breakingDialog.close());
+  breakingDialog.addEventListener('click', (event) => {
+    if (event.target === breakingDialog) breakingDialog.close();
+  });
+  breakingDialog.addEventListener('close', () => {
+    breakingVideo?.pause();
+    try {
+      localStorage.setItem(breakingStorageKey, '1');
+    } catch (error) {
+      /* storage blocked — the popup will simply appear again next visit */
+    }
+  });
+
+  let breakingDismissed = false;
+  try {
+    breakingDismissed = localStorage.getItem(breakingStorageKey) === '1';
+  } catch (error) {
+    breakingDismissed = false;
+  }
+  if (!breakingDismissed) {
+    window.setTimeout(openBreaking, reducedMotion.matches ? 300 : 850);
+  }
+}
