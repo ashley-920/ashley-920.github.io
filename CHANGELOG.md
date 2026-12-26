@@ -4,6 +4,7 @@
 
 - Moved the completed Black Hat Europe briefing "Eyes on the Edge" from Upcoming Events into the Speaking archive.
 - Added DistrictCon 2027 (attending · Feb 6–7 · Washington, D.C.) to Upcoming Events and the signal bar.
+- Added the DEVCORE CONFERENCE 2027 talk "Eyes on the Edge" (speaker · Mar 13 · Taipei) to Upcoming Events and the signal bar.
 
 ## 2026-12-23
 

@@ -4,6 +4,7 @@
 
 - Black Hat Europe (Dec 9–10, 2026) has passed, so its "Eyes on the Edge" briefing moved from Upcoming Events into the Speaking archive, following the usual move-on-completion pattern.
 - DistrictCon Year Two ("DisCO TOgether") is Feb 6–7, 2027 at the Capital Hilton, Washington, D.C. (per districtcon.org). Added as an attending appearance in Upcoming Events and the signal bar; linked to districtcon.org until a dedicated 2027 page exists.
+- DEVCORE CONFERENCE 2027 is a single day, Sat Mar 13, 2027, at the Taipei International Convention Center (TICC), Taipei (per conf.devco.re/2027). The "Eyes on the Edge: From an In-the-Wild AitM Framework to an IP-Camera Vulnerability Chain" briefing — the same research given at Black Hat Europe 2026 — appears on the 2027 agenda; added as a speaking appearance in Upcoming Events and the signal bar, linked to the agenda. No per-talk time is published yet, so the row shows the date only. Reuses the existing DEVCORE event logo.
 
 ## 2026-12-23 content handover
 
