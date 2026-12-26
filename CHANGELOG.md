@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-26
+
+- Moved the completed Black Hat Europe briefing "Eyes on the Edge" from Upcoming Events into the Speaking archive.
+- Added DistrictCon 2027 (attending · Feb 6–7 · Washington, D.C.) to Upcoming Events and the signal bar.
+
 ## 2026-12-23
 
 - Added the 2026 SANS Difference Makers Award (Practitioner of the Year — DFIR & Threat Intelligence Forensicator) as a second card in the Honors band.

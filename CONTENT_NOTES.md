@@ -1,5 +1,10 @@
 # Content notes
 
+## 2026-12-26 content handover
+
+- Black Hat Europe (Dec 9–10, 2026) has passed, so its "Eyes on the Edge" briefing moved from Upcoming Events into the Speaking archive, following the usual move-on-completion pattern.
+- DistrictCon Year Two ("DisCO TOgether") is Feb 6–7, 2027 at the Capital Hilton, Washington, D.C. (per districtcon.org). Added as an attending appearance in Upcoming Events and the signal bar; linked to districtcon.org until a dedicated 2027 page exists.
+
 ## 2026-12-23 content handover
 
 - The Honors band's second card and the breaking-news popup cover the 2026 SANS Difference Makers Award: Practitioner of the Year in the DFIR & Threat Intelligence Forensicator category, announced at the December 15, 2026 ceremony in Washington, D.C. Category wording follows the awards page (https://www.sans.org/go/difference-makers-awards-2026).
