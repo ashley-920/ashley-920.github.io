@@ -1,5 +1,10 @@
 # Content notes
 
+## 2026-12-28 content handover
+
+- Opening the breaking-news award popup by clicking — the "Practitioner of the Year" honors card or the fixed "Breaking" pill — now starts the ceremony video with sound, because the click is a user gesture. The once-per-visit timed auto-open has no gesture, so it still opens paused with the controls ready. Closing the popup pauses playback.
+- The Upcoming Events left column now shows the event's start month alongside the year (NOV 2026, FEB/MAR/JUN 2027). It is a static label per row (matching how the year is authored); multi-day events keep the full date range in the detail line.
+
 ## 2026-12-26 content handover
 
 - Black Hat Europe (Dec 9–10, 2026) has passed, so its "Eyes on the Edge" briefing moved from Upcoming Events into the Speaking archive, following the usual move-on-completion pattern.

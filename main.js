@@ -520,14 +520,24 @@ const breakingDialog = document.querySelector('[data-breaking-dialog]');
 if (breakingDialog) {
   const breakingStorageKey = 'breaking-dma-2026-dismissed';
   const breakingVideo = breakingDialog.querySelector('video');
-  const openBreaking = () => {
+  const openBreaking = (autoplay = false) => {
     if (!breakingDialog.open) breakingDialog.showModal();
+    if (autoplay && breakingVideo) {
+      const played = breakingVideo.play();
+      if (played && typeof played.catch === 'function') {
+        played.catch(() => {
+          /* playback blocked — the controls stay available for a manual start */
+        });
+      }
+    }
   };
 
+  // A click is a user gesture, so the ceremony video may start with sound.
+  // The timed auto-open (below) calls openBreaking() with no gesture, so it stays paused.
   [...document.querySelectorAll('[data-breaking-open]')].forEach((opener) =>
     opener.addEventListener('click', (event) => {
       event.preventDefault();
-      openBreaking();
+      openBreaking(true);
     }),
   );
   breakingDialog

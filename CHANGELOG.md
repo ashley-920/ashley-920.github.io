@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-28
+
+- The award ceremony video now autoplays with sound when the breaking-news popup is opened by a click — from the "Practitioner of the Year" honors card or the "Breaking" pill. The timed once-per-visit auto-open still opens paused (no user gesture).
+- Upcoming Events now show the start month with the year in the left column (e.g. "MAR 2027"), so each entry's timing reads at a glance.
+
 ## 2026-12-26
 
 - Moved the completed Black Hat Europe briefing "Eyes on the Edge" from Upcoming Events into the Speaking archive.
