@@ -4,6 +4,7 @@
 
 - The award ceremony video now autoplays with sound when the breaking-news popup is opened by a click — from the "Practitioner of the Year" honors card or the "Breaking" pill. The timed once-per-visit auto-open still opens paused (no user gesture).
 - Upcoming Events now show the start month with the year in the left column (e.g. "MAR 2027"), so each entry's timing reads at a glance.
+- Made the Virus Bulletin 2026 recording "Break the Silence: Tracking Silent Lynx Through Exposed Infrastructure" the featured recording in Media; the Black Hat USA 2025 "Hacking the Status Quo" panel moved into the video-archive grid.
 
 ## 2026-12-26
 
